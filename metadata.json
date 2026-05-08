@@ -1,0 +1,6 @@
+{
+  "name": "HydroTrack Pro",
+  "description": "Premium water tracking app with real hydration scores, smart reminders, and advanced statistics.",
+  "requestFramePermissions": ["notifications"],
+  "majorCapabilities": ["auth", "database", "stats"]
+}
